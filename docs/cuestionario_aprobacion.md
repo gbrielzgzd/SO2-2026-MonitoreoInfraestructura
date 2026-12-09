@@ -1,5 +1,8 @@
 # Cuestionario de aprobación — Plataforma de Monitoreo de Infraestructura TI
 
+
+> **Nota de vigencia (09/12/2026):** este documento conserva la propuesta histórica de Prometheus. El README actual plantea PRTG; consultar el [MVP de PRTG](requisitos/mvp_prtg.md). La aprobación docente definitiva permanece pendiente de confirmación.
+
 **Curso:** Sistemas Operativos (SO2-2026)  
 **Equipo:** LGS SecOps  
 **Actualización:** 21/10/2026  
