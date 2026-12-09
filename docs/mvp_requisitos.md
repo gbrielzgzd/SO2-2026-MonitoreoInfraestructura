@@ -1,5 +1,8 @@
 # MVP y requisitos propuestos
 
+
+> **Nota de vigencia (09/12/2026):** este documento conserva la propuesta histórica de Prometheus. El README actual plantea PRTG; consultar el [MVP de PRTG](requisitos/mvp_prtg.md). La aprobación docente definitiva permanece pendiente de confirmación.
+
 **Proyecto:** Plataforma de Monitoreo de Infraestructura TI  
 **Equipo:** LGS SecOps  
 **Actualización:** 21/10/2026
