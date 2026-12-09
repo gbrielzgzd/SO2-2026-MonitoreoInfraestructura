@@ -146,6 +146,18 @@ Las responsabilidades se mantienen según la información registrada en el repos
 
 El informe técnico contiene el desarrollo detallado de la propuesta, el alcance, los indicadores, los requisitos, el plan de pruebas y las referencias.
 
+## Documentación vigente propuesta y seguimiento
+
+- [MVP PRTG](docs/requisitos/mvp_prtg.md)
+- [Arquitectura y flujo de monitoreo](docs/arquitectura/arquitectura_prtg.md)
+- [Manual preliminar](docs/manuales/manual_prtg.md)
+- [Plan de pruebas](docs/pruebas/plan_pruebas_prtg.md)
+- [Backlog](docs/proyecto/backlog.md)
+- [Cronograma](docs/proyecto/gantt/cronograma.md)
+- [Registro de evidencias](evidencias/README.md)
+
+Los documentos de Prometheus se conservan como antecedentes históricos; no representan el alcance vigente propuesto. La aprobación docente y los resultados de ejecución deben confirmarse con evidencias.
+
 ## Referencias oficiales
 
 - [PRTG Network Monitor](https://www.paessler.com/prtg)
