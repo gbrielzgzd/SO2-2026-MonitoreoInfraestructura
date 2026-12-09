@@ -6,7 +6,7 @@ Proyecto académico de **Sistemas Operativos II (SO2-2026)**.
 
 ## Avance verificado — 09/12/2026
 
-El despliegue observado utiliza Oracle VirtualBox (VM Alpine de 2048 MB), no Proxmox. PRTG se instaló mediante instalador Windows; ubicación física y versión exacta por confirmar. Net-SNMP instalado en Alpine. Cuatro sensores finales OK: tiempo de actividad SNMP v2 (76 s), carga media Linux SNMP v2 (0,34 a 1 minuto), Meminfo SNMP v2 (96 % de memoria disponible) y Ping (4 ms). La carga media no equivale a porcentaje de CPU. El sensor de disco falló con -2003 y no figura en la lista final. Se observaron errores de comunicación SNMP y posteriores recuperaciones; Telegram recibió mensajes de prueba, escalación y recuperación a las 15:22. No se demuestra una caída HTTP ni contraste independiente de métricas.
+El despliegue observado utiliza Oracle VirtualBox (VM Alpine de 2048 MB), no Proxmox. PRTG se instaló mediante instalador Windows; ubicación física y versión 26.4.126.1836+. Net-SNMP instalado en Alpine. Cuatro sensores finales OK: tiempo de actividad SNMP v2 (76 s), carga media Linux SNMP v2 (0,34 a 1 minuto), Meminfo SNMP v2 (96 % de memoria disponible) y Ping (4 ms). La carga media no equivale a porcentaje de CPU. El sensor de disco falló con -2003 y no figura en la lista final. Se observaron errores de comunicación SNMP y posteriores recuperaciones; Telegram recibió mensajes de prueba, escalación y recuperación a las 15:22. No se demuestra una caída HTTP ni contraste independiente de métricas.
 
 Ver [registro de evidencias](evidencias/README.md).
 
@@ -171,3 +171,7 @@ Los documentos de Prometheus se conservan como antecedentes históricos; no repr
 - [PRTG Network Monitor](https://www.paessler.com/prtg)
 - [Manual de PRTG](https://www.paessler.com/manuals/prtg)
 - [Documentación de sensores de PRTG](https://www.paessler.com/manuals/prtg/sensors)
+
+## Validación complementaria (09/12/2026)
+
+PRTG versión 26.4.126.1836+; SNMP v2c, puerto 161, espera 5 s, intervalo 60 s. Plantilla Telegram activa, envío inmediato sin resumen; acción HTTP POST con SNI y HTTP 1.0. No se incluyen credenciales. A las 15:25 se recibió advertencia Ping, a las 15:26 transición a fallo, a las 15:27 fallaron carga y memoria, a las 15:28 tiempo de actividad. La captura complementaria muestra los cuatro sensores en fallo, Ping con destino inaccesible y SNMP con timeout. La recuperación anterior de las 15:22 está documentada; no se demuestra una recuperación posterior a esta nueva caída. Disco y contraste de métricas siguen pendientes.
